@@ -76,10 +76,10 @@ public class Zadatak9dan4 {
         WebElement departmentInput = driver.findElement(By.id("department"));
         departmentInput.sendKeys(user1Department);
 
-        wait.until(ExpectedConditions.
-
-        WebElement submitButton = driver.findElement(By.id("submit"));
-        submitButton.click();
+//        wait.until(ExpectedConditions.
+//
+//        WebElement submitButton = driver.findElement(By.id("submit"));
+//        submitButton.click();
 
 
 
